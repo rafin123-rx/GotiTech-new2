@@ -1,0 +1,8 @@
+{
+  "name": "gotitech-professional-launcher",
+  "private": false,
+  "scripts": {
+    "start": "node GotiTech-Professional-Node24-Fixed/GotiTech-Professional/server.js",
+    "dev": "node GotiTech-Professional-Node24-Fixed/GotiTech-Professional/server.js"
+  }
+}
