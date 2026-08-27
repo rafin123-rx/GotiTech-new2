@@ -99,3 +99,4 @@ app.post("/api/admin/change-password",auth,adminOnly,async(req,res)=>{
 
 app.get("*",(req,res)=>res.sendFile(path.join(__dirname,"public","index.html")));
 app.listen(PORT,()=>console.log(`GotiTech running: http://localhost:${PORT}`));
+module.exports = app;
